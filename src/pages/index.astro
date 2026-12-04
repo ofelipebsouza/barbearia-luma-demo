@@ -1,0 +1,278 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+
+const whatsapp =
+  "https://wa.me/5531998407361?text=" +
+  encodeURIComponent("Olá! Vi o site da Barbearia Luma e quero saber mais sobre os serviços.");
+const instagram = "https://instagram.com/barbearialuma";
+const mapsBahia =
+  "https://www.google.com/maps/search/?api=1&query=Barbearia+Luma+Rua+da+Bahia+490+Centro+Belo+Horizonte";
+const mapsTupis =
+  "https://www.google.com/maps/search/?api=1&query=Barbearia+Luma+Rua+Tupis+753+Centro+Belo+Horizonte";
+---
+
+<Layout
+  title="Luma Barbearia — O corte certo, no lugar certo | Centro, Belo Horizonte"
+  description="Barbearia desde 2015 no Centro de Belo Horizonte. Duas unidades — Rua da Bahia, 490 e Rua Tupis, 753. Sem agendamento: chegou, sentou, cortou."
+>
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="#topo" class="flex items-center gap-3">
+        <span class="grid h-10 w-10 place-items-center rounded-lg bg-blade font-display text-xl tracking-wide text-cream">L</span>
+        <span class="leading-none">
+          <span class="block font-display text-2xl tracking-wider text-cream">LUMA</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[0.3em] text-wood">Barbearia · BH</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-cream/80 md:flex">
+        <a href="#servicos" class="hover:text-wood">Serviços</a>
+        <a href="#como-funciona" class="hover:text-wood">Como funciona</a>
+        <a href="#unidades" class="hover:text-wood">Unidades</a>
+      </nav>
+      <a
+        href={whatsapp}
+        target="_blank"
+        rel="noopener"
+        class="rounded-full bg-blade px-4 py-2 text-sm font-bold text-white transition hover:bg-red-700 sm:px-5"
+      >
+        Chamar no WhatsApp
+      </a>
+    </div>
+    <div class="barber-pole h-1.5 w-full"></div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+      <div
+        class="pointer-events-none absolute inset-0 opacity-[0.07]"
+        style="background-image: radial-gradient(circle at 1px 1px, #c89b5a 1px, transparent 0); background-size: 28px 28px;"
+      ></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <p class="inline-flex items-center gap-2 rounded-full border border-wood/40 bg-wood/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-wood">
+          Desde 2015 · Centro de Belo Horizonte
+        </p>
+        <h1 class="mt-6 max-w-3xl font-display text-7xl leading-[0.9] tracking-wide text-cream sm:text-8xl lg:text-9xl">
+          O CORTE CERTO,<br />
+          <span class="text-wood">NO LUGAR CERTO.</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-cream/75">
+          Barbearia no Centro de BH com duas unidades. Sem agendamento:
+          chegou, sentou, cortou. Atendimento direto, no seu tempo.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-blade px-6 py-3.5 font-bold text-white transition hover:bg-red-700"
+          >
+            Chamar no WhatsApp
+          </a>
+          <a
+            href="#unidades"
+            class="rounded-full border border-cream/30 px-6 py-3.5 font-bold text-cream transition hover:border-wood hover:text-wood"
+          >
+            Ver as duas unidades
+          </a>
+        </div>
+        <dl class="mt-12 flex flex-wrap gap-x-10 gap-y-4">
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">Desde</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">2015</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">Unidades no Centro</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">02</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">No Instagram</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">+4 mil seguidores</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="overflow-hidden border-y border-white/10 bg-coal py-3">
+      <div class="animate-marquee flex w-max gap-8 whitespace-nowrap font-display text-2xl tracking-widest text-cream/70">
+        <span>CORTE ✦ BARBA ✦ SEM AGENDAMENTO ✦ CENTRO BH ✦ DESDE 2015 ✦ CORTE ✦ BARBA ✦ SEM AGENDAMENTO ✦ CENTRO BH ✦ DESDE 2015 ✦&nbsp;</span>
+        <span>CORTE ✦ BARBA ✦ SEM AGENDAMENTO ✦ CENTRO BH ✦ DESDE 2015 ✦ CORTE ✦ BARBA ✦ SEM AGENDAMENTO ✦ CENTRO BH ✦ DESDE 2015 ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- Serviços -->
+    <section id="servicos" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <p class="text-xs font-bold uppercase tracking-[0.3em] text-wood">Serviços</p>
+      <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">O QUE A GENTE FAZ</h2>
+      <p class="mt-3 max-w-2xl text-cream/70">
+        O essencial da barbearia, bem feito. Valores sob consulta — chama no
+        WhatsApp e confirma o que você precisa.
+      </p>
+      <div class="mt-10 grid gap-4 sm:grid-cols-3">
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-wood">01</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">CORTE</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Corte masculino com acabamento. O estilo que você pedir, com o
+            cuidado de quem corta há mais de 10 anos.
+          </p>
+          <p class="mt-4 text-sm font-bold text-wood">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-wood">02</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">BARBA</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Barba desenhada e alinhada, com navalha e finalização. Para quem
+            gosta do visual sempre em dia.
+          </p>
+          <p class="mt-4 text-sm font-bold text-wood">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-blade/50 bg-coal p-6">
+          <p class="font-display text-4xl text-blade">03</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">CORTE + BARBA</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            O combo completo: corte e barba na mesma visita, saindo pronto.
+          </p>
+          <p class="mt-4 text-sm font-bold text-wood">Valor sob consulta</p>
+        </article>
+      </div>
+      <aside class="mt-6 flex flex-col gap-3 rounded-2xl border border-wood/40 bg-wood/10 p-5 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-sm leading-relaxed text-cream/85">
+          <strong class="text-wood">Primeiro corte:</strong> a barbearia
+          costuma ter promoção para novos clientes — confirme valores e
+          condições no WhatsApp antes de ir.
+        </p>
+        <a href={whatsapp} target="_blank" rel="noopener" class="shrink-0 rounded-full bg-wood px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-wood-light">
+          Confirmar no WhatsApp
+        </a>
+      </aside>
+    </section>
+
+    <!-- Como funciona -->
+    <section id="como-funciona" class="scroll-mt-24 border-y border-white/10 bg-coal">
+      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <p class="text-xs font-bold uppercase tracking-[0.3em] text-wood">Como funciona</p>
+        <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">SEM AGENDAMENTO. É SÓ CHEGAR.</h2>
+        <div class="mt-10 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-blade">1</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">ESCOLHA A UNIDADE</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Rua da Bahia ou Rua Tupis — as duas ficam no Centro, pertinho uma da outra.</p>
+          </div>
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-blade">2</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">CHEGUE E SENTE</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Não precisa agendar. É só chegar, falar o que você quer e aguardar sua vez.</p>
+          </div>
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-blade">3</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">SAIA NO ESTILO</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Corte, barba ou os dois — e aproveita para acompanhar as promoções no Instagram.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unidades -->
+    <section id="unidades" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <p class="text-xs font-bold uppercase tracking-[0.3em] text-wood">Unidades</p>
+      <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">DUAS UNIDADES NO CENTRO</h2>
+      <div class="mt-10 grid gap-4 md:grid-cols-2">
+        <article class="overflow-hidden rounded-2xl border border-white/10 bg-coal">
+          <div class="barber-pole-thin h-2 w-full"></div>
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.3em] text-wood">Unidade 1</p>
+            <h3 class="mt-2 font-display text-4xl tracking-wide text-cream">RUA DA BAHIA</h3>
+            <p class="mt-2 text-lg text-cream/80">Rua da Bahia, 490 — Centro<br />Belo Horizonte · MG</p>
+            <dl class="mt-5 space-y-1 text-sm text-cream/70">
+              <div class="flex justify-between gap-4"><dt>Segunda a sexta</dt><dd class="font-semibold text-cream">7h30 – 20h</dd></div>
+              <div class="flex justify-between gap-4"><dt>Sábado</dt><dd class="font-semibold text-cream">7h30 – 18h</dd></div>
+            </dl>
+            <a href={mapsBahia} target="_blank" rel="noopener" class="mt-6 inline-block rounded-full border border-cream/30 px-5 py-2.5 text-sm font-bold text-cream transition hover:border-wood hover:text-wood">
+              Como chegar →
+            </a>
+          </div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-white/10 bg-coal">
+          <div class="barber-pole-thin h-2 w-full"></div>
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.3em] text-wood">Unidade 2</p>
+            <h3 class="mt-2 font-display text-4xl tracking-wide text-cream">RUA TUPIS</h3>
+            <p class="mt-2 text-lg text-cream/80">Rua Tupis, 753 — Centro<br />Belo Horizonte · MG</p>
+            <dl class="mt-5 space-y-1 text-sm text-cream/70">
+              <div class="flex justify-between gap-4"><dt>Segunda a sexta</dt><dd class="font-semibold text-cream">7h30 – 20h</dd></div>
+              <div class="flex justify-between gap-4"><dt>Sábado</dt><dd class="font-semibold text-cream">7h30 – 18h</dd></div>
+            </dl>
+            <a href={mapsTupis} target="_blank" rel="noopener" class="mt-6 inline-block rounded-full border border-cream/30 px-5 py-2.5 text-sm font-bold text-cream transition hover:border-wood hover:text-wood">
+              Como chegar →
+            </a>
+          </div>
+        </article>
+      </div>
+      <p class="mt-4 text-xs text-sand">
+        Horários conforme divulgação pública — confirme pelo WhatsApp antes de ir.
+        Em breve: uma terceira unidade Luma.
+      </p>
+    </section>
+
+    <!-- CTA final -->
+    <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-24">
+      <div class="relative overflow-hidden rounded-3xl bg-blade px-6 py-12 text-center sm:px-12">
+        <div class="barber-pole-thin absolute inset-x-0 top-0 h-2"></div>
+        <h2 class="font-display text-5xl tracking-wide text-white sm:text-6xl">BORA CORTAR?</h2>
+        <p class="mx-auto mt-3 max-w-md text-white/85">
+          Chama no WhatsApp ou acompanha as promoções no Instagram. Sem
+          agendamento, sem complicação.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-white px-6 py-3.5 font-bold text-blade transition hover:bg-cream"
+          >
+            WhatsApp · (31) 99840-7361
+          </a>
+          <a
+            href={instagram}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full border-2 border-white/70 px-6 py-3.5 font-bold text-white transition hover:bg-white/10"
+          >
+            Instagram · @barbearialuma
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-coal">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <p class="font-display text-3xl tracking-wider text-cream">LUMA <span class="text-wood">BARBEARIA</span></p>
+          <p class="mt-1 text-sm text-cream/60">O corte certo, no lugar certo. Desde 2015.</p>
+        </div>
+        <div class="text-sm text-cream/70">
+          <p>Rua da Bahia, 490 · Rua Tupis, 753 — Centro, Belo Horizonte · MG</p>
+          <p class="mt-1">
+            <a href={whatsapp} target="_blank" rel="noopener" class="text-wood hover:underline">(31) 99840-7361</a>
+            <span class="mx-2 text-sand">·</span>
+            <a href={instagram} target="_blank" rel="noopener" class="text-wood hover:underline">@barbearialuma</a>
+          </p>
+        </div>
+      </div>
+      <div class="mt-8 border-t border-white/10 pt-6 text-xs leading-relaxed text-sand">
+        <p>
+          Site de demonstração — proposta de Felipe Souza. Informações
+          públicas da Barbearia Luma (Instagram e diretórios); preços e
+          horários a confirmar com a barbearia.
+        </p>
+      </div>
+    </div>
+  </footer>
+</Layout>

@@ -1,0 +1,19 @@
+{
+  "name": "barbearia-luma-demo",
+  "version": "1.0.0",
+  "description": "Site de demonstra\u00e7\u00e3o para a Barbearia Luma (Belo Horizonte) \u2014 proposta de Felipe Souza",
+  "main": "index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^5.18.2",
+    "tailwindcss": "^4.3.5"
+  }
+}
